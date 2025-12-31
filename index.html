@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Atifa ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+      color: #fff;
+      overflow: hidden;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 350px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      animation: fadeIn 1.2s ease;
+    }
+    h1 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      background: #ff4f7b;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="content">
+    <h1>💌 Hey Atifa…</h1>
+    <p>Someone made this just for you 🥰</p>
+    <button onclick="next()">Tap to Open ❤️</button>
+  </div>
+
+  <script>
+    function next() {
+      document.getElementById("content").innerHTML = `
+        <h1>🎉 Happy New Year Atifa 🎉</h1>
+        <p>
+          Dear Atifa,<br><br>
+          Tum meri zindagi ka sabse cute surprise ho 💕<br>
+          Tumhari smile meri har problem bhula deti hai 😊<br>
+          Iss New Year me bas ek hi wish hai…<br>
+          Tum hamesha mere saath raho ❤️<br><br>
+          — Misbah
+        </p>
+        <button onclick="final()">Next 💖</button>
+      `;
+    }
+
+    function final() {
+      document.getElementById("content").innerHTML = `
+        <h1>🥹</h1>
+        <p>
+          I’m so lucky to have you, Atifa 💕<br>
+          Forever starts with us 💖
+        </p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
